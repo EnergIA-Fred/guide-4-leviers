@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>4 leviers puissants, le guide – Frédéric Camilo</title>
+<meta name="description" content="Un guide de 13 pages pour les entrepreneurs de TPE-PME : 4 leviers, des exercices courts et des exemples concrets. À demander par mail.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="4 leviers puissants, le guide des entrepreneurs de TPE-PME">
+<meta property="og:description" content="13 pages, des exercices courts et des exemples concrets. À demander par mail.">
+<meta property="og:image" content="https://energia-fred.github.io/guide-4-leviers/partage.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--marine:#0F172A;--canard:#137381;--givre:#95EDF9;--beige:#F9FEE7}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--marine);font:17px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p{margin:0}
+h2{font-size:clamp(28px,4vw,40px);line-height:1.12;color:var(--canard)}
+h3{font-size:21px;line-height:1.25}
+.bande{padding:clamp(48px,7vw,88px) max(5vw,18px)}
+.dedans{max-width:1120px;margin:auto}
+header{padding:18px max(5vw,18px)}
+header img{width:120px}
+.accueil{position:relative;overflow:hidden;background:var(--canard);color:#fff}
+.accueil .dedans{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,6vw,80px);align-items:center}
+.rose{position:absolute;width:760px;right:-170px;top:50%;transform:translateY(-50%) rotate(18deg);opacity:.13}
+h1{font-size:clamp(44px,7vw,82px);line-height:1;font-weight:700}
+.sous{margin-top:22px;font-size:clamp(20px,2.4vw,26px);line-height:1.35;color:var(--givre);font-weight:600}
+.accueil p.texte{margin-top:18px;max-width:34em}
+.bouton{display:inline-block;margin-top:30px;padding:16px 28px;border-radius:10px;background:var(--marine);color:#fff;font-weight:700;font-size:18px;text-decoration:none}
+.bouton:hover{background:#1d2942}
+.clair{background:var(--givre);color:var(--marine)}
+.clair:hover{background:#fff}
+a:focus-visible{outline:3px solid var(--givre);outline-offset:4px}
+.info{margin-top:12px;font-size:15px}
+.couverture{border-radius:6px;box-shadow:0 26px 50px rgba(15,23,42,.42);transform:rotate(3deg);max-width:380px;width:100%;justify-self:center}
+.leviers{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.leviers li{background:var(--beige);border-radius:14px;padding:26px;display:grid;grid-template-columns:48px minmax(0,1fr);gap:18px}
+.leviers b{width:48px;height:48px;border-radius:50%;background:var(--canard);color:#fff;font-size:22px;display:grid;place-items:center}
+.leviers p{margin-top:6px}
+.apercu{background:var(--marine);color:#fff}
+.apercu h2{color:var(--givre)}
+.apercu .dedans{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.apercu ul{margin:22px 0 0;padding-left:1.1em}
+.apercu li{margin-top:10px}
+.pages{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.pages img{border-radius:6px}
+.moi .dedans{display:grid;grid-template-columns:260px minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.moi img{border-radius:26px;width:260px}
+.moi p{margin-top:14px;max-width:40em}
+.fin{background:var(--canard);color:#fff;text-align:center}
+.fin h2{color:#fff}
+footer{padding:26px max(5vw,18px);font-size:15px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:center}
+footer a{color:var(--canard);padding:6px 0}
+.carte{background:#fff;color:var(--marine);border-radius:16px;padding:clamp(22px,3vw,34px);box-shadow:0 26px 50px rgba(15,23,42,.35)}
+.carte .tete{display:grid;grid-template-columns:84px minmax(0,1fr);gap:18px;align-items:center;margin-bottom:18px}
+.carte .tete img{border-radius:4px;box-shadow:0 6px 16px rgba(15,23,42,.3)}
+.carte h2{font-size:26px}
+.plein{display:block;text-align:center;margin-top:20px;background:var(--canard)}
+.plein:hover{background:#0e5762}
+.ou{margin-top:20px;font-size:15px}
+.adresse{font-weight:700;font-size:18px;overflow-wrap:anywhere}
+.adresse a{color:var(--canard)}
+#copier{margin-top:10px;padding:10px 16px;min-height:44px;font:inherit;font-size:15px;font-weight:600;color:var(--canard);background:#fff;border:1.5px solid var(--canard);border-radius:8px;cursor:pointer}
+#copier:focus-visible{outline:3px solid var(--canard);outline-offset:2px}
+.petit{font-size:14px;line-height:1.45;margin-top:12px}
+.petit a{color:var(--canard)}
+@media(max-width:760px){
+ .accueil .dedans,.apercu .dedans,.leviers,.moi .dedans{grid-template-columns:minmax(0,1fr)}
+ .couverture{max-width:250px}
+ .leviers li{padding:20px;gap:14px}
+ .moi img{width:200px}
+ .bouton{display:block;text-align:center}
+}
+</style>
+</head>
+<body>
+<header><div class="dedans"><a href="https://www.fredericcamilo-coach.fr/"><img src="logo.png" width="658" height="406" alt="Frédéric Camilo, retour au site"></a></div></header>
+<main>
+<section class="accueil bande">
+ <svg class="rose" viewBox="-100 -100 200 200" aria-hidden="true" fill="#fff"><circle r="96" fill="none" stroke="#fff" stroke-width="1.6"/><circle r="62" fill="none" stroke="#fff" stroke-width=".6"/><path opacity=".55" transform="rotate(45)" d="M0-58 7-7 58 0 7 7 0 58-7 7-58 0-7-7Z"/><path d="M0-84 10-10 84 0 10 10 0 84-10 10-84 0-10-10Z"/></svg>
+ <div class="dedans">
+  <div>
+   <h1>4 leviers puissants</h1>
+   <p class="sous">Pour générer du résultat efficacement et rapidement, sans budget publicitaire</p>
+   <p class="texte">Un guide pour vous, qui pilotez une TPE ou une PME : des mots simples, des questions directes, des actions à votre portée.</p>
+  </div>
+  <div class="carte" id="demande">
+   <div class="tete"><img src="couverture.jpg" width="900" height="1200" alt="Couverture du guide 4 leviers puissants"><h2>Demandez-moi le guide par mail</h2></div>
+   <p>Cliquez sur le bouton : votre mail est déjà écrit. Ajoutez votre prénom, puis envoyez-le. Je vous réponds avec le guide.</p>
+   <a class="bouton plein" href="mailto:frederic.camilo@orange.fr?subject=Je%20souhaite%20recevoir%20le%20guide%204%20leviers%20puissants&amp;body=Bonjour%20Fr%C3%A9d%C3%A9ric%2C%0D%0A%0D%0AJe%20souhaite%20recevoir%20votre%20guide%20%C2%AB%204%20leviers%20puissants%20%C2%BB.%0D%0A%0D%0AMon%20pr%C3%A9nom%20%3A%20%0D%0AMon%20entreprise%20%3A%20%0D%0A%0D%0AMerci%20et%20%C3%A0%20bient%C3%B4t">Je demande mon guide</a>
+   <p class="ou">Ou écrivez-moi directement :</p>
+   <p class="adresse"><a href="mailto:frederic.camilo@orange.fr?subject=Je%20souhaite%20recevoir%20le%20guide%204%20leviers%20puissants&amp;body=Bonjour%20Fr%C3%A9d%C3%A9ric%2C%0D%0A%0D%0AJe%20souhaite%20recevoir%20votre%20guide%20%C2%AB%204%20leviers%20puissants%20%C2%BB.%0D%0A%0D%0AMon%20pr%C3%A9nom%20%3A%20%0D%0AMon%20entreprise%20%3A%20%0D%0A%0D%0AMerci%20et%20%C3%A0%20bient%C3%B4t">frederic.camilo@orange.fr</a></p>
+   <button type="button" id="copier">Copier l’adresse</button>
+   <p class="petit">Guide gratuit, 13 pages en PDF. Votre adresse sert à vous répondre et à vous envoyer le guide. <a href="https://www.fredericcamilo-coach.fr/politique-de-confidentialite">Politique de confidentialité</a></p>
+  </div>
+ </div>
+</section>
+
+<section class="bande"><div class="dedans">
+ <h2>Vos 4 leviers</h2>
+ <ol class="leviers">
+  <li><b>1</b><div><h3>Se ressentir plus puissant(e)</h3><p>Un exercice de 5 minutes, à tester demain matin.</p></div></li>
+  <li><b>2</b><div><h3>Muscler son hygiène mentale</h3><p>Quatre exercices courts et un programme sur 7 jours.</p></div></li>
+  <li><b>3</b><div><h3>Bâtir des partenariats solides</h3><p>Cinq exemples et un mail prêt à adapter.</p></div></li>
+  <li><b>4</b><div><h3>Se faire recommander</h3><p>La question à poser et quatre idées de parrainage.</p></div></li>
+ </ol>
+</div></section>
+
+<section class="apercu bande"><div class="dedans">
+ <div>
+  <h2>Un guide à mettre en pratique</h2>
+  <ul>
+   <li><strong>Observer :</strong> où en est votre entreprise aujourd’hui, et vous avec elle ?</li>
+   <li><strong>Clarifier :</strong> quel levier compte le plus pour vous en ce moment ?</li>
+   <li><strong>Expérimenter :</strong> quelle action lancez-vous dans les 24 à 48 heures ?</li>
+  </ul>
+ </div>
+ <div class="pages">
+  <img src="page-puissance.jpg" width="700" height="933" loading="lazy" alt="Page du guide sur le premier levier">
+  <img src="page-partenaires.jpg" width="700" height="933" loading="lazy" alt="Page du guide avec le mail de partenariat">
+ </div>
+</div></section>
+
+<section class="moi bande"><div class="dedans">
+ <img src="frederic-camilo.jpg" width="640" height="904" loading="lazy" alt="Frédéric Camilo, souriant">
+ <div>
+  <h2>Frédéric Camilo</h2>
+  <p>Coach professionnel certifié et chef d’entreprise depuis 2009. Cabinet à Véretz, près de Tours.</p>
+  <p>Passionné par les entrepreneurs qui veulent offrir le meilleur à leur famille et à leurs collaborateurs.</p>
+  <p><strong>Ma clé, c’est l’amour : j’aime mes clients.</strong></p>
+ </div>
+</div></section>
+
+<section class="fin bande"><div class="dedans">
+ <h2>Choisissez un levier et lancez-vous</h2>
+ <a class="bouton clair" href="mailto:frederic.camilo@orange.fr?subject=Je%20souhaite%20recevoir%20le%20guide%204%20leviers%20puissants&amp;body=Bonjour%20Fr%C3%A9d%C3%A9ric%2C%0D%0A%0D%0AJe%20souhaite%20recevoir%20votre%20guide%20%C2%AB%204%20leviers%20puissants%20%C2%BB.%0D%0A%0D%0AMon%20pr%C3%A9nom%20%3A%20%0D%0AMon%20entreprise%20%3A%20%0D%0A%0D%0AMerci%20et%20%C3%A0%20bient%C3%B4t">Je demande mon guide</a>
+</div></section>
+</main>
+<footer>
+ <a href="https://www.fredericcamilo-coach.fr/">fredericcamilo-coach.fr</a>
+ <a href="https://www.fredericcamilo-coach.fr/mentions-legales">Mentions légales</a>
+ <a href="https://www.fredericcamilo-coach.fr/politique-de-confidentialite">Politique de confidentialité</a>
+</footer>
+<script>
+{
+ const b=document.getElementById('copier');
+ b.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText('frederic.camilo@orange.fr');b.textContent='Adresse copiée'}
+  catch{getSelection().selectAllChildren(document.querySelector('.adresse a'));b.textContent='Adresse sélectionnée'}
+  setTimeout(()=>b.textContent='Copier l’adresse',2500);
+ });
+}
+</script>
+</body>
+</html>
