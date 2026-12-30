@@ -40,6 +40,9 @@ a:focus-visible{outline:3px solid var(--givre);outline-offset:4px}
 .leviers li{background:var(--beige);border-radius:14px;padding:26px;display:grid;grid-template-columns:48px minmax(0,1fr);gap:18px}
 .leviers b{width:48px;height:48px;border-radius:50%;background:var(--canard);color:#fff;font-size:22px;display:grid;place-items:center}
 .leviers p{margin-top:6px}
+.duo{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:center;margin-top:36px}
+.duo .leviers{margin:0;grid-template-columns:minmax(0,1fr)}
+.duo img{border-radius:14px;box-shadow:0 10px 30px rgba(15,23,42,.18)}
 .apercu{background:var(--marine);color:#fff}
 .apercu h2{color:var(--givre)}
 .apercu .dedans{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:center}
@@ -68,6 +71,7 @@ footer a{color:var(--canard);padding:6px 0}
 .petit{font-size:14px;line-height:1.45;margin-top:12px}
 .petit a{color:var(--canard)}
 @media(max-width:760px){
+ .duo{grid-template-columns:minmax(0,1fr)}
  .accueil .dedans,.apercu .dedans,.leviers,.moi .dedans{grid-template-columns:minmax(0,1fr)}
  .couverture{max-width:250px}
  .leviers li{padding:20px;gap:14px}
@@ -101,12 +105,12 @@ footer a{color:var(--canard);padding:6px 0}
 
 <section class="bande"><div class="dedans">
  <h2>Vos 4 leviers</h2>
- <ol class="leviers">
+ <div class="duo"><img src="visuel-4-paliers.jpg" width="1080" height="1350" loading="lazy" alt="Une personne monte quatre paliers vers son objectif : pour avancer vers le revenu mensuel dont vous rêvez"><ol class="leviers">
   <li><b>1</b><div><h3>Se ressentir plus puissant(e)</h3><p>Un exercice de 5 minutes, à tester demain matin.</p></div></li>
   <li><b>2</b><div><h3>Muscler son hygiène mentale</h3><p>Quatre exercices courts et un programme sur 7 jours.</p></div></li>
   <li><b>3</b><div><h3>Bâtir des partenariats solides</h3><p>Cinq exemples et un mail prêt à adapter.</p></div></li>
   <li><b>4</b><div><h3>Se faire recommander</h3><p>La question à poser et quatre idées de parrainage.</p></div></li>
- </ol>
+ </ol></div>
 </div></section>
 
 <section class="apercu bande"><div class="dedans">
